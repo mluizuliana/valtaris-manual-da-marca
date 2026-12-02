@@ -1,10 +1,6 @@
 # valtaris-manual-da-marca
 
-Este repositório reúne a identidade visual da Valtaris e os materiais da sua primeira estrutura comercial. A Valtaris está definindo sua oferta para empresas, com exemplos de atuação em consultoria, criação de sites e organização de processos.
-
-> Entender o desafio. Dar forma à solução.
-
-A abordagem é entender a demanda, avaliar a viabilidade e propor um escopo claro, com entregas, prazo e investimento.
+Este repositório reúne a identidade visual da Valtaris e os materiais da sua primeira estrutura comercial. A Valtaris está definindo sua oferta para empresas, com exemplos de atuação em consultoria, criação de sites e organização de processos. A abordagem é entender a demanda, avaliar a viabilidade e propor um escopo claro, com entregas, prazo e investimento.
 
 ## O que está no kit
 
