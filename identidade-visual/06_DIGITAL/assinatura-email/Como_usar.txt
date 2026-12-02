@@ -1,0 +1,9 @@
+ASSINATURA DE E-MAIL
+
+1. Abra assinatura.html no navegador para visualizar o modelo.
+2. Troque os dados fictícios pelos canais aprovados da empresa.
+3. No editor de assinaturas do seu e-mail, insira o texto e adicione logo-valtaris.png como imagem. Ajuste a largura para 96 px, sem distorcer.
+4. Se usar importação HTML, substitua a referência local da imagem por uma imagem incorporada ou hospedada em endereço permanente. Um caminho local não funciona para o destinatário.
+5. Remova o aviso de exemplo somente depois de revisar os dados e faça um envio de teste para conferir imagem, links e visualização no celular.
+
+O HTML é um modelo local. A compatibilidade final depende do serviço de e-mail. Não há rastreamento, scripts ou recursos remotos.

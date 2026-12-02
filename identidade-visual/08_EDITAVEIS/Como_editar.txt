@@ -1,0 +1,15 @@
+EDITÁVEIS
+
+Cartões e peças digitais: arquivos SVG nesta pasta. Abrir em editor vetorial que preserve texto, como Inkscape, Illustrator ou Figma. Instalar as fontes incluídas em 07_FONTES antes de editar. O logotipo está em contornos; o texto das aplicações permanece editável.
+
+Documentos: arquivos DOCX em 05_DOCUMENTOS.
+Apresentação: PPTX em 04_COMERCIAL.
+Assinatura: HTML em 06_DIGITAL/assinatura-email.
+
+Salvar uma cópia a cada projeto. Depois de qualquer edição, exportar novamente o PDF e conferir a paginação. As tabelas do Word não calculam preços automaticamente.
+
+CAPAS E ENCERRAMENTOS
+Os títulos e as frases das capas e dos encerramentos permanecem editáveis no Word. A composição visual está inserida no cabeçalho, atrás do texto, em resolução de 300 dpi. Os fundos em SVG desta pasta permitem edição vetorial da composição. Preserve as quebras de seção para não alterar os cabeçalhos do miolo.
+
+ORÇAMENTO ONLINE
+HTML, CSS e JavaScript em 10_ORCAMENTO_ONLINE, com instruções de personalização.

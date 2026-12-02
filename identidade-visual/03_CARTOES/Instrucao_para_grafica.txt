@@ -1,0 +1,10 @@
+VALTARIS | CARTÃO DEMONSTRATIVO
+
+Formato final: 90 x 50 mm. Sangria: 3 mm por lado.
+PDF de sangria: 96 x 56 mm, 2 páginas; frente e verso.
+TrimBox indica o corte. Não acrescentar margens brancas nem ajustar à página.
+Textos principais ficam a pelo menos 4 mm do corte.
+Cor: RGB; converter para o perfil definido pela gráfica e solicitar prova. O arquivo não é PDF/X certificado. Dourado impresso, sem separação metálica.
+Sugestão para cotação: papel branco 300 a 350 g/m², acabamento fosco, impressão colorida em ambas as faces.
+
+As artes contêm dados fictícios. Substituir os dados no SVG editável e exportar novo PDF antes de produzir. Os SVGs de edição estão em 08_EDITAVEIS; eles representam o tamanho final sem sangria.

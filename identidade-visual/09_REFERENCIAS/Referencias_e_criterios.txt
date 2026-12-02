@@ -1,0 +1,23 @@
+VALTARIS | Referências de projeto
+Consulta: 08/10/2026
+
+As referências orientaram o método e a consistência entre peças. Não foram copiados logotipos, imagens, textos ou layouts de outras marcas.
+
+1. Pentagram — Sustainability Solutions Group
+https://www.pentagram.com/work/sustainability-solutions-group
+Princípio observado: uma identidade deve funcionar como linguagem coerente em relatórios, apresentações e outros pontos de contato. Aplicação na Valtaris: hierarquia, tipografia e paleta comuns às peças.
+
+2. Hatched — Vanguardia Consulting
+https://hatchedlondon.com/work/vanguardia-brand-identity/
+Princípio observado: dar presença a uma consultoria sem perder precisão na sua expressão. Aplicação na Valtaris: equilíbrio entre o monograma existente e documentos claros.
+
+3. COLLINS — Brand Creation
+https://wearecollins.com/programs/brand-creation/
+Princípio observado: a criação de marca precisa conversar com a definição do negócio. Aplicação na Valtaris: oferta comercial apresentada como hipótese, sem inventar um portfólio consolidado.
+
+4. Adobe — Source Sans e Source Serif
+https://github.com/adobe-fonts/source-sans
+https://github.com/adobe-fonts/source-serif
+Fontes usadas: Source Sans 3 e Source Serif 4. Arquivos e licenças de distribuição incluídos em 07_FONTES.
+
+Base visual principal: PDF fornecido da Valtaris, preservado em 02_MARCA/originais. Todas as aplicações partem dessa arte.

@@ -1,0 +1,11 @@
+VALTARIS | Arquivos de marca
+
+O PDF recebido está preservado na pasta originais. Suas duas páginas contêm imagens de 2480 × 2480 px, sem vetores.
+Os SVGs são uma vetorização técnica da composição clara, com as letras convertidas em contornos e o monograma reconstruído a partir dos vértices observados. Pequenas diferenças de antialiasing e gradação são inerentes à conversão. A composição escura usa o mesmo desenho com letras claras. A arte original permanece a referência de aprovação.
+
+principal: marca completa com descritor original.
+compacta: monograma e nome, para aplicações pequenas.
+simbolo: somente o monograma, para avatar e aplicações de apoio.
+assinatura: somente o nome, para rodapés e apoio.
+
+claro/escuro indicam o fundo recomendado; todos os PNGs têm fundo transparente. preto/branco são versões monocromáticas. Não alterar os contornos ou a proporção.

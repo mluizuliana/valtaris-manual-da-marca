@@ -1,0 +1,26 @@
+VALTARIS | ORÇAMENTO ONLINE DEMONSTRATIVO
+
+ABRIR NO COMPUTADOR
+Abra index.html no navegador. Mantenha estilo.css, interacao.js e a pasta assets ao lado do HTML. A apresentação inclui as fontes e o PDF; não precisa buscar imagens ou fontes em serviços externos.
+
+A navegação por seções, os detalhes das entregas e o download do PDF funcionam no arquivo local. O botão de copiar pontos usa a área de transferência quando o navegador permite; caso contrário, oferece o texto selecionado para copiar manualmente.
+
+O QUE O EXEMPLO APRESENTA
+Capa, contexto da demanda, escopo com critérios de aprovação, cronograma, investimento, condições, pontos para uma conversa e encerramento. Não há cadastro, aceite digital, envio de mensagens ou contratação automática. As marcações não são armazenadas.
+
+PERSONALIZAR
+1. Duplique a pasta inteira antes de criar uma proposta para outro cliente.
+2. Edite os textos de index.html: cliente, referência, data, validade, contexto, entregas, limites, prazos, valores e condições. Preserve os nomes dos arquivos, os links e os identificadores das seções.
+3. Se mudar a referência da proposta, atualize também o texto de cópia em interacao.js.
+4. Confira manualmente a soma dos itens e as parcelas. Os valores são textos fixos, sem cálculo automático.
+5. Atualize a proposta em Word, exporte um novo PDF e substitua assets/Proposta_Exemplo.pdf. A página e o PDF precisam apresentar o mesmo conteúdo comercial.
+6. Abra a versão final no computador e no celular. Confirme a leitura, os links, os detalhes e o PDF antes de compartilhar.
+7. Uma edição local não altera automaticamente a versão hospedada. É necessário publicar uma nova versão para atualizar o link online.
+
+ARQUIVOS
+index.html: conteúdo da proposta.
+estilo.css: composição, cores, tipografia e regras de impressão.
+interacao.js: índice, detalhes de revisão e cópia dos pontos selecionados.
+assets: marca, fontes, licenças e PDF.
+
+Todos os nomes, valores, datas e condições são exemplos. Os serviços apresentados precisam corresponder à oferta efetivamente definida para cada projeto.

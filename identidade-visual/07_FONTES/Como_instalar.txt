@@ -1,0 +1,7 @@
+FONTES VALTARIS
+
+Instale Source Sans 3 Regular, Source Sans 3 Semibold, Source Serif 4 Regular e Source Serif 4 Semibold antes de editar. Os arquivos TTF e as licenças originais estão nesta pasta.
+
+Windows: abrir cada TTF e clicar em Instalar. Fechar e reabrir Word, PowerPoint ou editor vetorial depois da instalação.
+
+Os PDFs finais já contêm fontes incorporadas. Os SVGs têm fontes incorporadas para visualização em navegadores compatíveis, mas editores vetoriais podem exigir instalação local.

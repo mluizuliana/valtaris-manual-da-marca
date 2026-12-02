@@ -1,0 +1,38 @@
+VALTARIS | IDENTIDADE VISUAL
+Edição 02 — outubro de 2026
+Arquivos sincronizados em 09/10/2026.
+
+COMECE POR 00_COMECE_AQUI/Valtaris_Visao_Geral.pdf
+Esse arquivo apresenta o conjunto e explica onde encontrar cada peça.
+
+O kit é inteiramente demonstrativo. Nome Sobrenome, Empresa Exemplo, contato@example.com, telefones, valores e prazos são exemplos que devem ser substituídos antes do uso comercial.
+
+PRINCIPAIS ENTREGAS
+- Manual de marca, com 11 páginas e regras para capas e encerramentos.
+- Logotipo principal, versão compacta, símbolo e assinatura, em SVG, PNG e PDF.
+- Cartão de visita, frente e verso, com versão de sangria.
+- Apresentação comercial de 7 páginas, em PDF e PPTX.
+- Proposta em branco e exemplo preenchido.
+- Orçamento resumido de exemplo.
+- Levantamento de demanda, registro de reunião e registro de entrega.
+- Papel timbrado.
+- Avatar, capa horizontal, dois posts e peça vertical de contato.
+- Assinatura de e-mail em HTML e texto, com instruções.
+- Fontes, licenças e aplicações SVG editáveis.
+- Orçamento online demonstrativo, com cópia local completa em 10_ORCAMENTO_ONLINE.
+
+NESTA EDIÇÃO
+Cartões com frase de posicionamento e exemplos de serviços. Todos os documentos de atendimento têm capa e encerramento próprios; nomes, datas, códigos e valores começam na segunda página. As capas e os encerramentos têm texto editável no Word, sobre uma composição visual da marca. O orçamento online usa o mesmo escopo e os mesmos valores da proposta de exemplo em PDF.
+
+EDIÇÃO
+Instale as quatro fontes de 07_FONTES antes de editar DOCX, PPTX e SVG. Clique duas vezes em cada fonte e escolha Instalar. As fontes não foram instaladas no sistema por este kit. Os PDFs já incluem as fontes necessárias para leitura.
+
+Os arquivos editáveis permanecem em suas pastas de uso, e os SVGs de aplicações estão em 08_EDITAVEIS. Crie uma cópia antes de adaptar uma peça. Exporte novamente o PDF depois da alteração e confira o resultado. Os PDFs de formulário são estáticos; use o DOCX para preencher digitalmente.
+
+ORIGEM DA MARCA
+O PDF fornecido foi mantido sem alterações em 02_MARCA/originais. As duas páginas originais são imagens de 2480 x 2480 px. Os SVGs são uma vetorização técnica da arte clara, sem trocar as letras por outra fonte. A versão técnica pode apresentar pequenas diferenças de antialiasing e gradação em relação à imagem original. A arte original continua sendo a referência.
+
+PRODUÇÃO
+Todos os contatos e conteúdos de exemplo precisam ser substituídos antes de uso comercial. O cartão tem sangria e TrimBox definidos. As cores estão em RGB, sem certificação PDF/X. A gráfica deve preparar o perfil de impressão e fornecer uma prova. O dourado é uma cor impressa, sem tinta metálica ou hot stamping neste arquivo.
+
+O site institucional não foi desenvolvido. O orçamento online é uma apresentação demonstrativa de um projeto, com acesso privado. A pasta 10_ORCAMENTO_ONLINE contém instruções para abrir e personalizar a cópia local. Referências profissionais consultadas estão em 09_REFERENCIAS.

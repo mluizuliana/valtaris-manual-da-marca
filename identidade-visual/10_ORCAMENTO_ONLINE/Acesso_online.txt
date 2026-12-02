@@ -1,0 +1,9 @@
+VALTARIS | APRESENTAÇÃO ONLINE
+
+https://valtaris-proposta-exemplo.cocoric-9948.chatgpt.site
+
+Versão demonstrativa publicada com acesso privado, restrito à conta proprietária. Entre com a mesma conta usada para criar o projeto. O link ainda não está liberado para clientes.
+
+Para abrir a cópia local, use index.html nesta pasta. As instruções de personalização estão em Como_usar.txt.
+
+Alterar os arquivos locais não atualiza automaticamente o link publicado. A versão online e o PDF devem ser revisados juntos a cada nova proposta.
